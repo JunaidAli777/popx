@@ -41,7 +41,7 @@ const AccountSettings = () => {
             </div>
           </div>
         ) : (
-          <h1 className='text-4xl'>please login to view the user profile!</h1>
+          <h1 className='text-4xl'>please create an account to view the user profile!</h1>
         )}
       </>
     )
