@@ -7,4 +7,8 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss()],
+  publicDir: 'public',
+  build: {
+    copyPublicDir: true,
+  }
 })
